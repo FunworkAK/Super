@@ -46,15 +46,6 @@
   },
   {
     "tienda": "walmart",
-    "ingredienteId": "guisquil",
-    "nombre": "Guisquil - 1 Unidad",
-    "tamano": 1,
-    "precio": 5.6,
-    "actualizado": "2026-12-08",
-    "fuente": "extractor"
-  },
-  {
-    "tienda": "walmart",
     "ingredienteId": "ejote",
     "nombre": "Ejote Go fresh tipo Francés Empacado - 454 g",
     "tamano": 454,
@@ -236,9 +227,9 @@
   {
     "tienda": "walmart",
     "ingredienteId": "crema",
-    "nombre": "Crema Pura Pasajinak 500ml",
-    "tamano": 500,
-    "precio": 25,
+    "nombre": "Crema Esencia Castilla - 250ml",
+    "tamano": 250,
+    "precio": 5.75,
     "actualizado": "2026-12-08",
     "fuente": "extractor"
   },
@@ -290,9 +281,9 @@
   {
     "tienda": "walmart",
     "ingredienteId": "frijol-negro",
-    "nombre": "Frijol La Chula Entero Negro - 1810 g",
-    "tamano": 1810,
-    "precio": 18,
+    "nombre": "Sasson Frijoles Negros Doypack - 992 g",
+    "tamano": 992,
+    "precio": 9,
     "actualizado": "2026-12-08",
     "fuente": "extractor"
   },
@@ -326,9 +317,9 @@
   {
     "tienda": "walmart",
     "ingredienteId": "aceite",
-    "nombre": "Aceite Purela Vegetal - 2900 ml",
-    "tamano": 2900,
-    "precio": 47.03,
+    "nombre": "Aceite Vegetal Aurora con omega 3 y 6 - 3000 ml",
+    "tamano": 3000,
+    "precio": 53,
     "actualizado": "2026-12-08",
     "fuente": "extractor"
   },
