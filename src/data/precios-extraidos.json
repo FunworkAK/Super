@@ -29,9 +29,9 @@
   {
     "tienda": "walmart",
     "ingredienteId": "papa",
-    "nombre": "Papa Super Granel Libra - 3 a 4 Unidades por Libra Aproximadamente",
+    "nombre": "Papa Hortifruti Super Red - 10 a 13 Unidades por Libra Aproximadamente",
     "tamano": 453.6,
-    "precio": 9.4,
+    "precio": 9,
     "actualizado": "2026-12-16",
     "fuente": "extractor"
   },
@@ -164,9 +164,9 @@
   {
     "tienda": "walmart",
     "ingredienteId": "pollo-pechuga",
-    "nombre": "Pechuga de Pollo Pio Lindo con hueso - Precio Indicado por libra",
-    "tamano": 453.6,
-    "precio": 15.75,
+    "nombre": "Filete de pechuga de pollo Pio Lindo corte fresco - 3 lb",
+    "tamano": 1360.8,
+    "precio": 34,
     "actualizado": "2026-12-16",
     "fuente": "extractor"
   },
@@ -182,18 +182,18 @@
   {
     "tienda": "walmart",
     "ingredienteId": "res-guisar",
-    "nombre": "Lomo de Res Relleno Don Cristobal Res Economico, Precio indicado por libra",
+    "nombre": "Costilla Marketside de res en bandeja - Precio indicado por libra",
     "tamano": 453.6,
-    "precio": 25.9,
+    "precio": 22,
     "actualizado": "2026-12-16",
     "fuente": "extractor"
   },
   {
     "tienda": "walmart",
     "ingredienteId": "res-asar",
-    "nombre": "Lomo de Res Relleno Don Cristobal Res Economico, Precio indicado por libra",
+    "nombre": "Costilla Marketside de res en bandeja - Precio indicado por libra",
     "tamano": 453.6,
-    "precio": 25.9,
+    "precio": 22,
     "actualizado": "2026-12-16",
     "fuente": "extractor"
   },
@@ -373,7 +373,7 @@
     "ingredienteId": "pan-molde",
     "nombre": "Pan Sandwich Europa Butter Top 2 Pack - 1000 g",
     "tamano": 2,
-    "precio": 35,
+    "precio": 37.5,
     "actualizado": "2026-12-16",
     "fuente": "extractor"
   },
